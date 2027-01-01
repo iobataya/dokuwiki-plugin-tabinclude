@@ -4,6 +4,7 @@
  * @license    GPL 2 (http://www.gnu.org/licenses/gpl.html)
  * 
  * @author DelD <deldadam@gmail.com>
+ * @author Szíjártó Levente Pál <szijartoleventepal@gmail.com>
  */
 $lang['use_first_heading']     = 'Elsődleges cím használata a fülön';
 $lang['namespace_in_tab']      = 'Névterek az oldalazonosítóval (ID-vel) együtt';
